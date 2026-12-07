@@ -9,6 +9,17 @@
 
 </div>
 
+## 🌍 Open-source contributions
+
+I contribute upstream to the tools I use. Every merged pull request I have opened on someone else's project:
+
+[![Merged PRs](https://img.shields.io/badge/Merged_PRs-view_all-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Amerged+-user%3ABhargavvv412)
+[![Open PRs](https://img.shields.io/badge/Open_PRs-view_all-0969da?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Aopen+-user%3ABhargavvv412)
+
+<!-- Add curated rows here once PRs are merged, e.g.
+| [org/repo](https://github.com/org/repo) | Short description of the change | [#123](https://github.com/org/repo/pull/123) |
+-->
+
 ## About
 
 I build **LLM-powered agents and end-to-end ML systems**, from prototype to something you can actually deploy. My focus is agentic AI (LangChain / LangGraph), practical MLOps (Docker, CI/CD, AWS) and clean, reproducible engineering.
@@ -42,17 +53,6 @@ I build **LLM-powered agents and end-to-end ML systems**, from prototype to some
 | [**NN-ADML-HACKTHON**](https://github.com/Bhargavvv412/NN-ADML-HACKTHON) | Hackathon build | ML |
 
 More in the [AI agents series](https://github.com/Bhargavvv412/ai-agents-series) and [ML projects](https://github.com/Bhargavvv412/ML-Projects-Realife).
-
-## Open-source contributions
-
-I contribute upstream to the tools I use. Every merged pull request I have opened on someone else's project:
-
-[![Merged PRs](https://img.shields.io/badge/Merged_PRs-view_all-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Amerged+-user%3ABhargavvv412)
-[![Open PRs](https://img.shields.io/badge/Open_PRs-view_all-0969da?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Aopen+-user%3ABhargavvv412)
-
-<!-- Add curated rows here once PRs are merged, e.g.
-| [org/repo](https://github.com/org/repo) | Short description of the change | [#123](https://github.com/org/repo/pull/123) |
--->
 
 ## GitHub stats
 
