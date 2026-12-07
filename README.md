@@ -13,12 +13,14 @@
 
 I contribute upstream to the tools I use. Every merged pull request I have opened on someone else's project:
 
+| Project | Contribution | PR | Status |
+|---|---|---|---|
+| [**greenfield-inc/Pane**](https://github.com/greenfield-inc/Pane) <br/> <sub>Cross-platform desktop app for running any coding agent (AGPL-3.0)</sub> | Added the ability to **clear completed rows from Archive Tasks**, resolving issue #973 | [#1476](https://github.com/greenfield-inc/Pane/pull/1476) | ![Merged](https://img.shields.io/badge/-Merged-8250df?logo=git-merge&logoColor=white) |
+
 [![Merged PRs](https://img.shields.io/badge/Merged_PRs-view_all-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Amerged+-user%3ABhargavvv412)
 [![Open PRs](https://img.shields.io/badge/Open_PRs-view_all-0969da?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+is%3Aopen+-user%3ABhargavvv412)
 
-<!-- Add curated rows here once PRs are merged, e.g.
-| [org/repo](https://github.com/org/repo) | Short description of the change | [#123](https://github.com/org/repo/pull/123) |
--->
+<!-- Add new rows to the table above as more PRs are merged. -->
 
 ## About
 
@@ -26,7 +28,7 @@ I build **LLM-powered agents and end-to-end ML systems**, from prototype to some
 
 - Building multi-agent workflows that research, analyse, review and generate
 - Shipping ML models behind APIs and containers, not just notebooks
-- Contributing upstream to open-source AI and developer tooling
+- Contributing upstream to open-source AI and developer tooling (merged into [Pane](https://github.com/greenfield-inc/Pane))
 - Hackathon builder: Odoo x GCET, NN-ADML
 
 ## Tech stack
