@@ -17,7 +17,7 @@
 I read the code of the tools I depend on, reproduce the bug, and send the fix upstream. Recent work spans AI-agent tooling, an MCP-enabled SDK and, in review, a RAG framework.
 
 <!-- OSS:START -->
-**3 merged pull requests across 2 projects** · 2 in review
+**3 merged pull requests across 2 projects** · 1 in review
 
 | Project | Contribution | PR |
 |---|---|---|
@@ -29,7 +29,6 @@ I read the code of the tools I depend on, reproduce the bug, and send the fix up
 
 | Project | Contribution | PR |
 |---|---|---|
-| [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) ![stars](https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat&label=%E2%98%85&color=555555) | Keep cells of rows wider than the header in Markdown tables | [#4734](https://github.com/agentscope-ai/agentscope/pull/4734) |
 | [**greenfield-inc/Pane**](https://github.com/greenfield-inc/Pane) ![stars](https://img.shields.io/github/stars/greenfield-inc/Pane?style=flat&label=%E2%98%85&color=555555) | List only set variables in WSLENV so WSL shells keep git config | [#1941](https://github.com/greenfield-inc/Pane/pull/1941) |
 
 <sub>Generated from [my pull requests](https://github.com/pulls?q=is%3Apr+author%3ABhargavvv412+-user%3ABhargavvv412). Repos under 50 stars are left out.</sub>
