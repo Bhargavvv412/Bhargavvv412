@@ -74,4 +74,4 @@ Also: [AI agents series](https://github.com/Bhargavvv412/ai-agents-series) · [M
 
 ## Contact
 
-Open to AI / ML engineering roles, internships and collaboration. [LinkedIn](https://www.linkedin.com/in/bhargav-gajera-5022a0378/) or [email](mailto:bhargav.gajera.412@gmail.com).
+[LinkedIn](https://www.linkedin.com/in/bhargav-gajera-5022a0378/) or [email](mailto:bhargav.gajera.412@gmail.com).
